@@ -1,0 +1,128 @@
+body {
+    width: 95%;
+    margin: 0 auto;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.top {
+    position: relative;
+    height: 200px;
+    background-image: url("../images/bgsky3.jpg");
+    text-align: center;
+    color: darkblue;
+}
+
+.top-title {
+    margin: 0;
+    font-size: 300%;
+    font-weight: bold;
+    font-style: italic;
+}
+
+.top-subtitle {
+    margin-top: 40px;
+    font-size: 240%;
+    font-weight: bold;
+}
+
+.top-plane {
+    position: absolute;
+    right: 250px;
+    bottom: 60px;
+    z-index: 1;
+}
+
+.news {
+    float: right;
+    width: 25%;
+    background-color: #dddddd;
+    border: 1px solid #999999;
+}
+
+.news h3 {
+    color: white;
+    background-color: blue;
+    text-align: center;
+    font-size: 120%;
+}
+
+.news p {
+    color: #666666;
+    font-size: 90%;
+    padding: 0 10px;
+}
+
+.main {
+    float: left;
+    width: calc(75% - 10px);
+}
+
+.logo {
+    float: left;
+    margin: 20px 20px 0 20px;
+}
+
+.introduction {
+    overflow: hidden;
+    background-color: white;
+    color: black;
+    text-align: justify;
+}
+
+.introduction p {
+    margin: 0;
+    padding: 20px 30px 20px 0;
+}
+
+.highlight {
+    color: blue;
+    font-weight: bold;
+    font-style: italic;
+}
+
+.gallery {
+    overflow: auto;
+    background-color: #999999;
+    padding: 10px;
+}
+
+.foto {
+    float: left;
+    margin: 10px;
+    padding: 10px;
+    background-color: white;
+    border: 1px dotted #999999;
+}
+
+.foto img {
+    display: block;
+    width: 180px;
+    height: 180px;
+}
+
+.bottom {
+    clear: both;
+    overflow: auto;
+    background-color: #666666;
+    color: white;
+    line-height: 2em;
+}
+
+.block {
+    float: left;
+    padding-left: 120px;
+}
+
+.bottom a {
+    color: white;
+}
+
+.bottom a:hover {
+    color: red;
+}
+
+.copyright {
+    text-align: center;
+    background-color: white;
+    color: black;
+}
