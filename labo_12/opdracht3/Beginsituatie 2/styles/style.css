@@ -1,0 +1,35 @@
+html {
+    background-color: #333;
+    font-family: helvetica;
+}
+
+* {
+    padding: 10px;
+}
+
+nav{
+    display: flex;
+}
+
+nav a{
+    flex: 1;
+}
+
+main{
+    display: flex;
+    flex-direction: column;
+}
+
+main div{
+    display: flex;
+    flex-direction: column;
+}
+
+@media (min-width: 701px){
+    main{
+        flex-direction: row;
+    }
+    main div{
+        flex: 1;
+    }
+}
